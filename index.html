@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vijayaraj S — Full Stack Developer</title>
+<meta name="claude:search" content="Minimal personal portfolio website of Vijayaraj S, a full stack developer working with React, Next.js and Node.js. Lists selected projects, work experience, skills and contact links. Clean single-page developer portfolio with light and dark themes.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{
+  --bg:#fafaf9;--fg:#1c1c1a;--muted:#6b6b66;--line:#e4e4e0;--accent:#1c1c1a;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#111110;--fg:#ecece8;--muted:#8f8f89;--line:#2a2a27;--accent:#ecece8}
+}
+:root[data-theme="dark"]{--bg:#111110;--fg:#ecece8;--muted:#8f8f89;--line:#2a2a27;--accent:#ecece8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:640px;margin:0 auto;padding:72px 24px 96px}
+nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:96px;font-size:14px;color:var(--muted)}
+nav a{color:var(--muted);text-decoration:none;margin-left:20px}
+nav a:hover{color:var(--fg)}
+nav .name{color:var(--fg);font-weight:600;margin:0}
+button.theme{background:none;border:0;color:var(--muted);cursor:pointer;font:inherit;margin-left:20px;padding:0}
+button.theme:hover{color:var(--fg)}
+h1{font-size:clamp(32px,6vw,44px);line-height:1.15;letter-spacing:-.02em;margin:0 0 20px;font-weight:600}
+.lead{color:var(--muted);font-size:18px;margin:0 0 28px}
+.links a{color:var(--fg);margin-right:20px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line)}
+.links a:hover{text-decoration-color:var(--fg)}
+section{margin-top:88px}
+h2{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 28px}
+.item{padding:20px 0;border-top:1px solid var(--line)}
+.item:last-child{border-bottom:1px solid var(--line)}
+.row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.title{font-weight:600}
+.meta{color:var(--muted);font-size:14px}
+.item p{margin:6px 0 8px;color:var(--muted);font-size:15px}
+.tags{font-size:13px;color:var(--muted)}
+.skills{display:grid;grid-template-columns:120px 1fr;gap:10px 16px;font-size:15px}
+.skills dt{color:var(--muted)}
+.skills dd{margin:0}
+footer{margin-top:96px;color:var(--muted);font-size:13px}
+@media (max-width:520px){.skills{grid-template-columns:1fr;gap:2px}.skills dd{margin-bottom:12px}nav{margin-bottom:64px}}
+</style>
+</head>
+<body>
+<main>
+<nav>
+  <span class="name">Vijayaraj S</span>
+  <span><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a><button class="theme" id="t" aria-label="Toggle theme">Theme</button></span>
+</nav>
+
+<header>
+  <h1>Full stack developer building fast, scalable web apps.</h1>
+  <p class="lead">5+ years of experience with React, Next.js and Node.js across e-commerce, banking and marketplace products. Currently a Senior Digital Engineer at Sonata Software, based in Chennai.</p>
+  <div class="links"><a href="mailto:vijayarajsubramani@gmail.com">Email</a><a href="#contact">LinkedIn</a><a href="#contact">GitHub</a></div>
+</header>
+
+<section id="work">
+  <h2>Selected work</h2>
+  <div class="item">
+    <div class="row"><span class="title">Super App — Allen Solly</span><span class="meta">2024 – now</span></div>
+    <p>E-commerce platform with product browsing, secure checkout and multiple payment gateway integrations. Improved page load speed by 60%.</p>
+    <div class="tags">Next.js · Node.js</div>
+  </div>
+  <div class="item">
+    <div class="row"><span class="title">Digital Banking Platform</span><span class="meta">2023 – 2024</span></div>
+    <p>Customer dashboard with transaction history, fund transfers, beneficiaries and service requests. Role-based access, pagination and caching.</p>
+    <div class="tags">React · Next.js · Node.js · Express · Redis</div>
+  </div>
+  <div class="item">
+    <div class="row"><span class="title">DriveX</span><span class="meta">2022 – 2023</span></div>
+    <p>Certified pre-owned two-wheeler marketplace with search and filters, wishlist, buy/sell journeys and EMI flows. Server-side rendered for SEO.</p>
+    <div class="tags">React · Next.js · Node.js · Express · AWS</div>
+  </div>
+  <div class="item">
+    <div class="row"><span class="title">Doorkeeper</span><span class="meta">2020 – 2021</span></div>
+    <p>Admin portal handling authentication and authorization across internal and B2B apps.</p>
+    <div class="tags">React · Node.js · AWS Cognito · Serverless · DynamoDB</div>
+  </div>
+  <div class="item">
+    <div class="row"><span class="title">Family Tree</span><span class="meta">Personal project</span></div>
+    <p>Web app for mapping family relationships, supporting 1000+ members.</p>
+    <div class="tags">React · Node.js</div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="item"><div class="row"><span class="title">Senior Digital Engineer, Sonata Software</span><span class="meta">Jun 2024 – now</span></div></div>
+  <div class="item"><div class="row"><span class="title">Senior Software Engineer, Mirafra Technology</span><span class="meta">Nov 2023 – Jun 2024</span></div></div>
+  <div class="item"><div class="row"><span class="title">Software Engineer, Claritaz Tech</span><span class="meta">Feb 2022 – Apr 2023</span></div></div>
+  <div class="item"><div class="row"><span class="title">UI Developer, Simply-Logic Tech</span><span class="meta">Feb 2020 – Jul 2021</span></div></div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Frontend</dt><dd>React.js, Next.js, Redux, TypeScript, JavaScript, Tailwind, HTML5, CSS3</dd>
+    <dt>Backend</dt><dd>Node.js, Express.js, Nest.js, REST APIs</dd>
+    <dt>Cloud</dt><dd>AWS Lambda, S3, Cognito</dd>
+    <dt>Testing</dt><dd>React Testing Library</dd>
+  </dl>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Open to React and Node.js roles. The easiest way to reach me is by email.</p>
+  <div class="links"><a href="mailto:vijayarajsubramani@gmail.com">vijayarajsubramani@gmail.com</a></div>
+</section>
+
+<footer>© 2026 Vijayaraj S</footer>
+</main>
+<script>
+(function(){
+  var r=document.documentElement,b=document.getElementById('t');
+  b.addEventListener('click',function(){
+    var dark=r.getAttribute('data-theme')==='dark'||(!r.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);
+    r.setAttribute('data-theme',dark?'light':'dark');
+  });
+})();
+</script>
+</body>
+</html>
